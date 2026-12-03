@@ -33,9 +33,9 @@ class HTMLNode:
                 return HTMLNode(block_type)
             elif block_type == BlockType.CODE:
                 return HTMLNode(block_type)
-            elif block_type == BlockType.QUOTE:
-                return HTMLNode(block_type)
-            # elif block_type == BlockType.UNORDERED_LIST:
+            # elif block_type == BlockType.QUOTE:
             #     return HTMLNode(block_type)
+            elif block_type == BlockType.UNORDERED_LIST:
+                return HTMLNode(block_type)
             elif block_type == BlockType.ORDERED_LIST:
                 return HTMLNode(block_type)
